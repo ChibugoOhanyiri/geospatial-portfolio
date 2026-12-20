@@ -1,3 +1,6 @@
 [submodule "published/stac-environmental-processor"]
 	path = published/stac-environmental-processor
 	url = https://github.com/ChibugoOhanyiri/stac-environmental-processor.git
+[submodule "published/floodsource"]
+	path = published/floodsource
+	url = https://github.com/ChibugoOhanyiri/floodsource.git

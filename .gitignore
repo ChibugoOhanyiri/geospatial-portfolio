@@ -3,3 +3,5 @@
 .DS_Store
 # Private working copies (their public versions live under published/)
 /stac-environmental-processor/
+# FloodSource working copy: its own repository (linked under published/ once public)
+/mbo_floodsource/
